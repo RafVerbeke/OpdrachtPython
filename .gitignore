@@ -1,0 +1,1 @@
+\# Virtuele omgeving .venv/ venv/ env/ # Python cache \_\_pycache\_\_/ \*.py[cod] \*$py.class # Instellingenbestanden settings.py .env # Lokale database en exports (voorbeelddatabase houden we wel apart) abonnementen.db exports/
